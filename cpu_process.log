@@ -1,0 +1,8 @@
+2025-05-15 11:24:13 [PID:1234] [CPU:5%] [MEM:128MB] Process: apache2
+2025-05-15 11:24:14 [PID:2345] [CPU:12%] [MEM:256MB] Process: mysql
+2025-05-15 11:24:15 [PID:3456] [CPU:3%] [MEM:64MB] Process: sshd
+2025-05-15 11:24:16 [PID:4567] [CPU:25%] [MEM:512MB] Process: java
+2025-05-15 11:24:17 [PID:5678] [CPU:2%] [MEM:48MB] Process: cron
+2025-05-15 11:24:18 [PID:6789] [CPU:45%] [MEM:1024MB] Process: node
+2025-05-15 11:24:19 [PID:7890] [CPU:8%] [MEM:196MB] Process: nginx
+2025-05-15 11:24:20 [PID:8901] [CPU:30%] [MEM:768MB] Process: python
